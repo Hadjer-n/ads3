@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/ads3/static/css/main.17ab790c.css",
+    "main.js": "/ads3/static/js/main.81b7d9aa.js",
+    "static/media/LLM&chips.png": "/ads3/static/media/LLM&chips.1bcf52b8e15523505e88.png",
+    "static/media/SC.jpg": "/ads3/static/media/SC.8c9bf5eebe85fb8adb4d.jpg",
+    "static/media/ADS-removebg-preview.png": "/ads3/static/media/ADS-removebg-preview.f901ae571b2885da33b3.png",
+    "static/media/SDU-removebg-preview.png": "/ads3/static/media/SDU-removebg-preview.c839115916c68b9aff38.png",
+    "static/media/Muhammad.jpg": "/ads3/static/media/Muhammad.eb11ce6ae73223499214.jpg",
+    "index.html": "/ads3/index.html",
+    "main.17ab790c.css.map": "/ads3/static/css/main.17ab790c.css.map",
+    "main.81b7d9aa.js.map": "/ads3/static/js/main.81b7d9aa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.17ab790c.css",
+    "static/js/main.81b7d9aa.js"
+  ]
+}
